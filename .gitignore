@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Oversized challenge artifacts (kept out of git — see per-challenge READMEs)
+*.E01
+*.raw
+*.img
+core.*
+vmlinux
+bzImage
+*.cpio.gz
+*.resS
+UnityPlayer.dll
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
