@@ -1,3 +1,28 @@
+<!-- ===== ANIMATED CYBERPUNK-HUD BANNER (standalone SVG, animates via <img>) ===== -->
+<p align="center">
+  <img src="./banner.svg" alt="THRYVE CTF 2026 — 1st place — 14 challenges" width="100%">
+</p>
+
+<!-- ===== SHIELDS.IO BADGE ROW ===== -->
+<p align="center">
+  <img alt="Event" src="https://img.shields.io/badge/EVENT-Thryve_Ctf_2026-22e5ff?style=for-the-badge&labelColor=05060a">
+  <img alt="Placement" src="https://img.shields.io/badge/RESULT-1st_place-ffbf3f?style=for-the-badge&labelColor=05060a">
+  <img alt="Challenges" src="https://img.shields.io/badge/CHALLENGES-14-ff2bd6?style=for-the-badge&labelColor=05060a">
+  <img alt="Categories" src="https://img.shields.io/badge/CATEGORIES-crypto_forensics_osint_pwn_rev-8b5cff?style=for-the-badge&labelColor=05060a">
+</p>
+
+<!-- ===== BACK-LINK: part of hax1ng's CTF writeups collection ===== -->
+<p align="center">
+  <a href="https://github.com/hax1ng">
+    <img alt="Part of hax1ng's CTF writeups" src="https://img.shields.io/badge/%E2%97%89_part_of-hax1ng's_CTF_writeups-2bff88?style=for-the-badge&labelColor=05060a&logo=github&logoColor=dff7ff">
+  </a>
+</p>
+
+<p align="center">
+  <sub><code>● SYSTEM ONLINE</code> &nbsp;·&nbsp; <strong>THRYVE CTF 2026</strong> &nbsp;·&nbsp; 1st place &nbsp;·&nbsp; 14 challenges &nbsp;·&nbsp; crypto · forensics · osint · pwn · rev</sub>
+</p>
+
+---
 # Thryve CTF 2026 — Writeups 🥇
 
 > **🏆 1st Place Finish** — Thryve CTF 2026 (14 Aug 2026, 9-hour event)
